@@ -21,7 +21,7 @@ O site está no ar e em produção. Clique abaixo para visitar:
 
 ## 🖥️ Visualização
 
-<img width="1013" height="681" alt="image" src="https://github.com/user-attachments/assets/96ce1bea-237e-4896-9ec2-baf649570129" />
+![git-bl-pinturas4](https://github.com/user-attachments/assets/29b01107-e637-4c55-8ad5-e62e3cdc6223)
 
 
 ---
